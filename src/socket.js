@@ -37,7 +37,7 @@ function parseCookies(cookieHeader = "") {
 export function initSocket(server) {
   io = new Server(server, {
     cors: {
-      origin: corsOrigins,
+      origin: ["https://maintainiq-saas-frontend.vercel.app","http://localhost:5173"],
       credentials: true,
     },
   });
