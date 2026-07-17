@@ -8,7 +8,7 @@ MaintainIQ Backend is a scalable **Node.js + Express.js REST API** powering an e
 
 # 🌐 Live API
 
-> Add your deployed backend URL here
+> https://maintainiq-saas-backend.onrender.com/
 
 ```text
 https://your-backend-url.com
